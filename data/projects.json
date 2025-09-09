@@ -1,0 +1,18 @@
+[
+  {
+    "title": "Calculadora JS",
+    "description": "Una calculadora básica con HTML, CSS y JavaScript.",
+    "tech": ["HTML", "CSS", "JavaScript"],
+    "demo": "https://joaquinc2000.github.io/calculadora-js/",
+    "repo": "https://github.com/JoaquinC2000/calculadora-js",
+    "image": "assets/img/calculadora.png"
+  },
+  {
+    "title": "Blog React",
+    "description": "Un blog simple creado con React.",
+    "tech": ["React", "CSS"],
+    "demo": "#",
+    "repo": "#",
+    "image": "assets/img/blog.png"
+  }
+]
